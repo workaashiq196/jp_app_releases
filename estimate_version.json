@@ -1,14 +1,15 @@
 ﻿{
-  "version": "2.6.5",
-  "build_number": 5,
-  "release_date": "2026-11-28",
+  "version": "2.7.0",
+  "build_number": 6,
+  "release_date": "2026-11-29",
   "min_supported_version": "2.5.0",
   "download_url": "https://github.com/workaashiq196/jp_app_releases/raw/main/JP_Estimate_Update_Package.zip",
   "apk_download_url": "https://github.com/workaashiq196/jp_app_releases/raw/main/jp_estimate_app.apk",
   "changelog": [
-    "High-Performance Database Indexes for Estimates, Items, Clients & Inventory",
-    "Zero-Data-Loss Background PocketBase Schema & Index Migration",
-    "Automated Daily Database Backups (2:00 AM) & Log Retention Management",
-    "Universal Cross-Platform Release (Windows PC, Web & Android Mobile)"
+    "Factory Production Register & Auto Pipeline Matrix",
+    "Factory Chemical Consumption Formulas Master (2-Layer & 3-Layer)",
+    "Universal Zero-Data-Loss PocketBase Schema & Field Auto-Migration",
+    "Dual Weight Net / Gross & Core Weight Calculations",
+    "Multi-Platform Production Sync (PC, Web & Mobile APK)"
   ]
 }
