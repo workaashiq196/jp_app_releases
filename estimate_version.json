@@ -1,15 +1,15 @@
 ﻿{
-  "version": "2.7.1",
-  "build_number": 8,
+  "version": "2.7.2",
+  "build_number": 9,
   "release_date": "2026-11-30",
   "min_supported_version": "2.5.0",
   "download_url": "https://github.com/workaashiq196/jp_app_releases/raw/main/JP_Estimate_Update_Package.zip",
   "apk_download_url": "https://github.com/workaashiq196/jp_app_releases/raw/main/jp_estimate_app.apk",
   "changelog": [
-    "Cumulative Total Waste stage-by-stage calculation (PTG + Lam1 + Lam2 + Slit + Pouch)",
-    "Live real-time Waste KPI card reactivity on stock deduction panel",
-    "PocketBase persistence for all stage waste fields & cumulative waste",
-    "Unified Total Waste column in Factory Production, Auto Testing, and WIP tables",
-    "Total Waste included in PDF exports across all production registers"
+    "Zero Data Loss Guarantee: full backward-compatibility with both v2.6 and v2.7 server schemas",
+    "Client-side soft-delete filtering eliminating HTTP 400 on legacy server tables (work_tickets, clients, stock)",
+    "Hardened ngrok cloud tunnel connectivity with fail-fast recovery and adaptive 90s heartbeat",
+    "Strict Online-First data priority; resolved offline queue cache-merging bug",
+    "Clean session cache isolation on user logout and server reconnect"
   ]
 }
