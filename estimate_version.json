@@ -1,11 +1,11 @@
 {
-    "version":  "2.7.5",
-    "build_number":  12,
+    "version":  "2.7.6",
+    "build_number":  13,
     "release_date":  "2026-12-03",
     "min_supported_version":  "2.5.0",
     "download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/JP_Estimate_Update_Package.zip",
     "apk_download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/jp_estimate_app.apk",
     "changelog":  [
-                      "Fixed Windows batch updater syntax errors (\u0026 and parenthesis escaping) for smooth zero-downtime updates"
+                      "Future-proof PowerShell in-app updater engine: eliminates Windows batch (\u0026 / parenthesis) crashes permanently"
                   ]
 }
