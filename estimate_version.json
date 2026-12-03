@@ -1,15 +1,11 @@
 {
-    "version":  "2.7.3",
-    "build_number":  10,
-    "release_date":  "2026-12-01",
+    "version":  "2.7.4",
+    "build_number":  11,
+    "release_date":  "2026-12-03",
     "min_supported_version":  "2.5.0",
     "download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/JP_Estimate_Update_Package.zip",
     "apk_download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/jp_estimate_app.apk",
     "changelog":  [
-                      "Dynamic Formula Method Engine: 10-Micron Base Yield \u0026 Global GSM calculation for accurate chemical consumption",
-                      "Flexible Lamination Sequence support (Plain+Silver+LD \u0026 Plain+LD+Silver) with stage-by-stage roll weight tracking",
-                      "Godown Stock negative balance support \u0026 live deduction reactivity",
-                      "100% Safe PocketBase Auto-Migration: automatic timestamped pb_data backup, rollback on error, and NSSM health verification",
-                      "Improved Update Notification card displaying full Release Notes / Changelog"
+                      "Stage-wise Expected Weight now reflects total consumed material weight (Film + Ink/Gum + Solvent) across Printing, 1st Lam \u0026 2nd Lam"
                   ]
 }
