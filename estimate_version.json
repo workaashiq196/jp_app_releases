@@ -1,11 +1,11 @@
 {
-    "version":  "2.7.4",
-    "build_number":  11,
+    "version":  "2.7.5",
+    "build_number":  12,
     "release_date":  "2026-12-03",
     "min_supported_version":  "2.5.0",
     "download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/JP_Estimate_Update_Package.zip",
     "apk_download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/jp_estimate_app.apk",
     "changelog":  [
-                      "Stage-wise Expected Weight now reflects total consumed material weight (Film + Ink/Gum + Solvent) across Printing, 1st Lam \u0026 2nd Lam"
+                      "Fixed Windows batch updater syntax errors (\u0026 and parenthesis escaping) for smooth zero-downtime updates"
                   ]
 }
