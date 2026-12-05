@@ -1,15 +1,11 @@
 {
-    "version":  "2.7.8",
-    "build_number":  15,
-    "release_date":  "2026-12-03",
+    "version":  "2.7.9",
+    "build_number":  16,
+    "release_date":  "2026-12-05",
     "min_supported_version":  "2.5.0",
     "download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/JP_Estimate_Update_Package.zip",
     "apk_download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/jp_estimate_app.apk",
     "changelog":  [
-                      "Dynamic Formula Method Engine: 10-Micron Base Yield \u0026 Global GSM calculation for accurate chemical consumption",
-                      "Flexible Lamination Sequence support (Plain+Silver+LD \u0026 Plain+LD+Silver) with stage-by-stage roll weight tracking",
-                      "Godown Stock negative balance support \u0026 live deduction reactivity",
-                      "100% Safe PocketBase Auto-Migration: automatic timestamped pb_data backup, rollback on error, and NSSM health verification",
-                      "Improved Update Notification card displaying full Release Notes / Changelog"
+                      "Fixed Client \u0026 Server PC in-app updater (direct PowerShell launch, auto-UAC elevation when needed, and Inno Setup path support)"
                   ]
 }
