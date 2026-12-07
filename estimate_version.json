@@ -1,11 +1,13 @@
 {
-    "version":  "2.7.9",
-    "build_number":  16,
-    "release_date":  "2026-12-05",
+    "version":  "2.7.10",
+    "build_number":  17,
+    "release_date":  "2026-12-07",
     "min_supported_version":  "2.5.0",
     "download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/JP_Estimate_Update_Package.zip",
     "apk_download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/jp_estimate_app.apk",
     "changelog":  [
-                      "Fixed Client \u0026 Server PC in-app updater (direct PowerShell launch, auto-UAC elevation when needed, and Inno Setup path support)"
+                      "Fixed Online-First Estimate Save \u0026 Auto-Sync (eliminates false offline fallback and estimate_no unique collisions)",
+                      "Fixed Role-Based Queue Routing so only Marketing Staff estimates enter the Marketing Approval Queue",
+                      "Restored Marketing Estimate Review, Edit, Save \u0026 Approve workflow for MD, Manager, and Head roles"
                   ]
 }
