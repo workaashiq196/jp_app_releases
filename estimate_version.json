@@ -1,12 +1,15 @@
 {
-    "version":  "2.7.12",
-    "build_number":  19,
-    "release_date":  "2026-12-15",
+    "version":  "2.7.13",
+    "build_number":  20,
+    "release_date":  "2026-12-17",
     "min_supported_version":  "2.5.0",
     "download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/JP_Estimate_Update_Package.zip",
     "apk_download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/jp_estimate_app.apk",
     "changelog":  [
-                      "Estimate Print Page Selection: print Estimate only, Terms \u0026 Conditions only, or custom pages with Copies stepper",
-                      "History table price columns (Sub Total, GST, Net Total) right-aligned with tabular figures"
+                      "New Goods Return Register: Track returned goods with Return Date, Matter Name, Reason, LR No/Date, Year Filter \u0026 Excel/PDF Export",
+                      "Animated Return Details View: Click any Matter Name to inspect full return, transport \u0026 resolution details",
+                      "Role-Based Security: PocketBase RBAC rules \u0026 User Master permissions matrix for Goods Return",
+                      "Cleaner Crash Log: Filters out transient LAN/PocketBase connection retries and keeps logs compact",
+                      "Safe PocketBase Auto-Migration: Automatic timestamped pb_data backup and schema migration on update"
                   ]
 }
