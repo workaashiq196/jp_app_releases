@@ -6,6 +6,11 @@
     "download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/JP_Estimate_Update_Package.zip",
     "apk_download_url":  "https://github.com/workaashiq196/jp_app_releases/raw/main/jp_estimate_app.apk",
     "changelog":  [
-                      "Editing Dialog Single-Save Fix: Saving inside the Edit Estimate dialog now immediately saves the entire estimate to the database without needing a second save"
+                      "Editing Dialog Single-Save Fix: Saving inside the Edit Estimate dialog now immediately saves the entire estimate to the database without needing a second save",
+                      "Auto-Calculation Lock on Edit: Opening an existing estimate or line item preserves your exact saved rates and per-kg values without resetting them",
+                      "1 kg Price Round-Up to Next Rs. 5: Automatic rate calculation now rounds up 1 kg prices to the next multiple of Rs. 5 (plus only, never down)",
+                      "Clean Estimate History Screen: Simplified columns (Est No, Date, Client Name, Total Value) with only View in the row; Copy, Share, Delete, Edit, Send to WT and PDF Preview are neatly inside the View dialog",
+                      "Tally-Style Keyboard Shortcuts and Navigation: Added sidebar toggle (Alt+A), unique shortcuts (A-E reserved for Costing Hub), renamed User \u0026 Permission (U), Esc exits search bars, and zero-jiggle Up/Down arrow navigation",
+                      "Safe Zero-Data-Loss Update and Rollback: Automatic pre-update snapshot (rollback/previous_stable) created before updating; customer database (pb_data) is strictly untouched"
                   ]
 }
